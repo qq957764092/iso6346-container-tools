@@ -1,0 +1,47 @@
+{
+  "name": "iso6346-container-tools",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript library for ISO 6346 shipping container number validation, 4-char ISO size/type decoding, BIC owner-prefix lookup, and tiered Demurrage & Detention (D&D) calculation.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "iso-6346",
+    "shipping-container",
+    "container-number",
+    "bic-code",
+    "demurrage",
+    "detention",
+    "ocean-freight",
+    "logistics",
+    "supply-chain",
+    "typescript"
+  ],
+  "author": "yusheng <contact@searchai.trade>",
+  "license": "MIT",
+  "homepage": "https://searchai.trade/tools/container-tracker-dd/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qq957764092/iso6346-container-tools.git"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}
